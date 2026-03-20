@@ -1,2 +1,3 @@
-# next-recommendation-engine-q7cs
-Automated issue comment bot repository
+# Next Recommendation Engine Q7Cs
+
+Automated issue comment bot repository.
